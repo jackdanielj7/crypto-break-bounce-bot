@@ -28,7 +28,7 @@ def keep_alive():
 # BINANCE CONNECTION
 # =========================
 
-exchange = ccxt.bybit({
+exchange = ccxt.okx({
     'enableRateLimit': True
 })
 
